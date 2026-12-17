@@ -188,6 +188,22 @@
         : null;
       // Set to true the day the iPhone app is on the App Store (js/main.js too).
       var APP_STORE_LIVE = true;
+      // Campaign links (/tt, /ig, /yt, /pin, /th, /x, /fb) arrive as ?c=<code>.
+      // The code goes to Play's install referrer and the App Store's campaign
+      // token; it names the platform only, never a person or device.
+      // APP_STORE_PT: the provider token from App Store Connect > App
+      // Analytics > Campaign link builder (empty until it is set).
+      var APP_STORE_PT = '';
+      var campaign = (location.search.match(/[?&]c=([a-z]{1,12})\b/) || [])[1];
+      if (campaign) {
+        document.querySelectorAll('[data-store]').forEach(function (link) {
+          if (link.dataset.store === 'google') {
+            link.href += '&referrer=' + encodeURIComponent('utm_source=' + campaign + '&utm_medium=social');
+          } else {
+            link.href += '?ct=' + campaign + (APP_STORE_PT ? '&pt=' + APP_STORE_PT : '') + '&mt=8';
+          }
+        });
+      }
       var target = null;
       document.querySelectorAll('[data-store]').forEach(function (link) {
         var ready = link.dataset.store !== 'apple' || APP_STORE_LIVE;
