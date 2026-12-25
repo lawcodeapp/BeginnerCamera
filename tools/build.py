@@ -302,9 +302,6 @@ def lesson(meta, body):
 '''
 
 
-# Pages still written by hand in the root, with the date each last changed.
-# A file for one of them in src/pages/ takes over.
-KEPT = {'support': '2026-11-08', 'privacy': '2026-12-17', 'terms': '2026-11-18'}
 PAGES, BODIES = {}, {}
 for f in sorted((ROOT / 'src').rglob('*.html')):
     m = re.match(r'<!--(\{.*?\})-->\s*(.*)', f.read_text(), re.S)
@@ -324,12 +321,12 @@ def main():
         out = ROOT / f'{slug}.html'
         out.parent.mkdir(exist_ok=True)
         out.write_text(re.sub(r'\n{2,}', '\n', page))
-    listed = {s for s, m in PAGES.items() if not m.get('noindex')} | set(KEPT)
+    listed = {s for s, m in PAGES.items() if not m.get('noindex')}
     order = ['index', 'guides/index', *LESSONS] + sorted(listed - {'index', 'guides/index', *LESSONS})
     urls = ''
     for s in order:
-        meta = PAGES.get(s, {})
-        date = meta.get('effective') or (KEPT[s] if s not in PAGES else SITE['updated'])
+        meta = PAGES[s]
+        date = meta.get('effective', SITE['updated'])
         pics = f'<image:image><image:loc>{URL}/assets/og/{s.split("/")[-1]}.jpg</image:loc></image:image>' if meta.get('kind') == 'lesson' else ''
         urls += f'  <url><loc>{canonical(s)}</loc><lastmod>{date}</lastmod>{pics}</url>\n'
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '

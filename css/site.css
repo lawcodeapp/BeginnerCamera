@@ -297,6 +297,8 @@ td:last-child, th:last-child { padding-right: 0; }
 .tryit--mid p { margin: 0; } .tryit .tryit__title { color: var(--mark); font-weight: 600; font-size: 20px; line-height: 1.25; margin-bottom: 4px; }
 .tryit--mid .store { min-height: 52px; font-size: 17px; }
 .note { padding: 18px 20px; background: var(--paper-sunk); margin-top: 20px; }
+.note h2 { margin-top: 4px; }
+.note > .btn { margin: 16px 0 8px; }
 .sheet { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 26px 20px; margin-top: 24px; list-style: none; }
 .sheet .lines .l { stroke: var(--on); }
 .sheet h3 { font-size: 16px; margin: 10px 0 2px; }

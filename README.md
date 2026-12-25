@@ -12,12 +12,11 @@ python3 tools/build.py      # writes the .html pages, sitemap.xml and llms.txt
 
 ```
 src/site.json       release switches, "updated" date, App Store provider token
-src/pages/          home, course hub, about, download, 404
+src/pages/          home, course hub, about, download, support, privacy, terms, 404
 src/lessons/        one file per lesson (order: src/data/course.json)
 src/data/           guides, looks and scenes from the app (tools/sync_app.py), photo alt texts
 css/site.css, js/site.js     the current design
-css/style.css, js/main.js    the old design, still used by support, privacy and terms
-support.html, privacy.html, terms.html   still edited by hand
+css/style.css, js/main.js, assets/guides/, assets/screens/   the old design, no longer used; safe to delete
 tools/images.py     photos, looks, screens and share images from the app repo (needs pillow)
 tools/indexnow.py   tells Bing and other engines about changed pages, after a push
 ```
