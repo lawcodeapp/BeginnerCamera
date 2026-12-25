@@ -29,7 +29,7 @@ In `src/site.json` set `android_2_live` to `true` once 2.0 is on Google Play, an
 
 ## See which pages bring downloads
 
-Store links carry the page's name (`web-home`, `web-rule-of-thirds-iphone`...), never anything about a person. Google Play shows them in Play Console under acquisition reports. For the App Store, copy your provider token (`pt`) from App Store Connect > App Analytics > Campaigns into `app_store_pt` in `src/site.json`; without it Apple does not count campaigns. `/tt`, `/ig` and the other short links keep their own codes, and the QR code uses `qr`.
+Store links carry the page's name (`web-home`, `web-rule-of-thirds-iphone`...), never anything about a person. Google Play shows them in Play Console under acquisition reports. The App Store shows them in App Store Connect > Analytics > Acquisition > Campaigns, once a campaign has five first-time downloads. `app_store_pt` in `src/site.json` is the provider token (`pt`) Apple needs for this; it is the same for every campaign. `/tt`, `/ig` and the other short links keep their own codes, and the QR code uses `qr`.
 
 ## Address
 
