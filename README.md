@@ -39,7 +39,7 @@ The site lives at `beginnercam.com` (the `CNAME` file); `www.beginnercam.com` re
 
 - **Store badges.** The buttons are styled to look like the store badges. Apple and Google ask you to use their official artwork, so swap them in before launch: Apple's badge from <https://developer.apple.com/app-store/marketing/guidelines/> (App Store marketing tools) and Google's from <https://play.google.com/intl/en_us/badges/>.
 - **Logo.** The golden ratio camera icon: `assets/icon.webp` (256px, rounded corners baked in) on the page, `assets/icon-192.png` / `icon-512.png` in the web manifest and `apple-touch-icon.png` (180px, square; iOS rounds it). The favicon is the separate golden spiral emblem on a navy circle: `favicon.ico` (16/32/48px) and `assets/favicon-96.png`, with the gold lines thickened at small sizes so they stay visible.
-- **Screenshots.** `assets/app/` is made by `tools/images.py` from the app repo. The example photos are AI-made; the footer and About page say so.
+- **Screenshots.** `assets/app/` is made by `tools/images.py` from the app repo. The footer and About page say the example photos were not taken with the app; keep that line.
 - **Privacy policy and terms.** Final for the app as of October 22, 2026 (no account, nothing uploaded, RevenueCat for purchases, local notifications, offer times in Keychain and iCloud). Update them whenever the app starts handling data differently (for example analytics or v2 ads), and keep them in step with the App Store privacy labels.
 
 ## Host on GitHub Pages

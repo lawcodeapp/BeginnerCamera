@@ -276,7 +276,7 @@ def footer():
 <nav aria-labelledby="f1"><h2 id="f1">Composition course</h2><ul>{li([('All lessons', '/guides/')] + popular)}</ul></nav>
 <nav aria-labelledby="f2"><h2 id="f2">Beginner Cam</h2><ul>{li([('About', '/about'), ('Support', '/support'), ('Privacy Policy', '/privacy'), ('Terms of Use', '/terms')])}</ul></nav>
 <nav aria-labelledby="f3"><h2 id="f3">Follow</h2><ul>{social}</ul></nav></div>
-<div class="foot__legal"><p>The example photos on this site were made with AI to show each layout clearly. They were not taken with Beginner Cam.</p>
+<div class="foot__legal"><p>The photos on this site are examples that show each layout. They were not taken with Beginner Cam.</p>
 <p>© 2026 Beginner Cam. Apple and App Store are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC. Galaxy is a trademark of Samsung Electronics.</p></div></div></footer>
 <div class="bar"><div><strong>Beginner Cam</strong><span>Free to start. No account.</span></div><a class="btn btn--small" data-get href="/download">Get the app</a></div>
 <script src="/js/site.js" defer></script>
