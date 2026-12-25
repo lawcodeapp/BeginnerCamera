@@ -1,0 +1,33 @@
+# Beginner Cam
+
+> Beginner Cam (full name: Beginner Cam: Aesthetic Camera) is a composition camera app for iPhone and Android. It draws a guide for the scene over the live camera, with an example photo for each guide, so people line up the shot before they tap. It also adds film-inspired looks to photos and videos.
+
+- Download: https://beginnercam.com/download (App Store: https://apps.apple.com/app/id6823768363, Google Play: https://play.google.com/store/apps/details?id=com.reach.beginnercamera)
+- Phones: iOS 16 or later, Android 8.0 or later
+- Price: free to download and use with the free guides and looks. One optional in-app payment unlocks everything. No subscription and no ads.
+- Contents: 30 composition guides, 120 example photos, 20 film-inspired looks, 8 kinds of scene (people, food, scenery, city, pets, cafes, concerts, camping), 16 languages
+- Modes: photo, video, and Dual (back and front cameras together, on phones that support it). No night or portrait mode.
+- Privacy: no account and no photo upload. Photos stay on the phone.
+- The free version adds a small mark to saved photos. The unlock removes it.
+- Made by Sopheareach Te, an independent developer.
+
+## Composition lessons
+
+- [How to take aesthetic photos with your phone](https://beginnercam.com/guides/how-to-take-aesthetic-photos): Aesthetic phone photos come from framing, soft light and one consistent look. Seven habits to copy, with example photos and their guide lines.
+- [Rule of thirds on iPhone and Android](https://beginnercam.com/guides/rule-of-thirds-iphone): The rule of thirds splits the frame into a 3 by 3 grid. Put your subject where the lines cross. See it on photos of people, food, pets, city and scenery.
+- [How to take good photos of people with your phone](https://beginnercam.com/guides/photos-of-people-phone): Where to put a person in the frame: full body, waist up, sitting, couples and groups. Where to stand, where to crop, and how to hand your phone to a friend.
+- [What is a composition camera app?](https://beginnercam.com/guides/composition-camera-app): A composition camera app draws framing guides over the live camera so you place your subject before you shoot. How it compares with your phone's built-in grid.
+- [How to turn on the camera grid on iPhone, Pixel and Galaxy](https://beginnercam.com/guides/camera-grid-iphone-android): Turn on camera grid lines on iPhone (Settings, Camera, Grid), Google Pixel (Settings, More settings, Grid type) and Samsung Galaxy, and how to use them.
+- [Leading lines photography with a phone](https://beginnercam.com/guides/leading-lines-photography): Leading lines are roads, rails, paths or counters that point at your subject. How to find them, where to stand, and what to avoid, with phone examples.
+- [Frame within a frame photography](https://beginnercam.com/guides/frame-within-a-frame): Frame within a frame means shooting through a doorway, window, arch or branches so it surrounds your subject. How to do it with a phone, with examples.
+- [Food photography with your phone](https://beginnercam.com/guides/food-photography-iphone): Shoot flat food from straight above and tall food from the side, beside a window with the flash off. Layouts for one plate, three dishes or a full table.
+- [How to take good concert photos with your phone](https://beginnercam.com/guides/concert-photos-phone): Turn the flash off, tap the bright stage and lower the exposure, then use the crowd, the barriers or your friends as the subject. Layouts that work in the dark.
+- [Golden ratio vs rule of thirds](https://beginnercam.com/guides/golden-ratio-vs-rule-of-thirds): Rule of thirds lines sit at 33% and 67% of the frame. Golden ratio lines sit at about 38% and 62%, closer to the center. See both, and the golden spiral.
+- [Photo composition cheat sheet](https://beginnercam.com/guides/composition-cheat-sheet): Thirty photo composition layouts and seven pose guides on one printable page, each drawn on an example photo with a one-line tip, from easy to advanced.
+
+## About the app
+
+- [About and press facts](https://beginnercam.com/about)
+- [Support](https://beginnercam.com/support)
+- [Privacy Policy](https://beginnercam.com/privacy)
+- [Terms of Use](https://beginnercam.com/terms)

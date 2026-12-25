@@ -1,0 +1,23 @@
+# Beginner Cam
+
+> Beginner Cam (full name: Beginner Cam: Aesthetic Camera) is a composition camera app for iPhone and Android. It draws a guide for the scene over the live camera, with an example photo for each guide, so people line up the shot before they tap. It also adds film-inspired looks to photos and videos.
+
+- Download: https://beginnercam.com/download (App Store: https://apps.apple.com/app/id6823768363, Google Play: https://play.google.com/store/apps/details?id=com.reach.beginnercamera)
+- Phones: iOS 16 or later, Android 8.0 or later
+- Price: free to download and use with the free guides and looks. One optional in-app payment unlocks everything. No subscription and no ads.
+- Contents: {{num.guides}} composition guides, {{num.examples}} example photos, {{num.looks}} film-inspired looks, 8 kinds of scene (people, food, scenery, city, pets, cafes, concerts, camping), 16 languages
+- Modes: photo, video, and Dual (back and front cameras together, on phones that support it). No night or portrait mode.
+- Privacy: no account and no photo upload. Photos stay on the phone.
+- The free version adds a small mark to saved photos. The unlock removes it.
+- Made by Sopheareach Te, an independent developer.
+
+## Composition lessons
+
+{{lessons}}
+
+## About the app
+
+- [About and press facts](https://beginnercam.com/about)
+- [Support](https://beginnercam.com/support)
+- [Privacy Policy](https://beginnercam.com/privacy)
+- [Terms of Use](https://beginnercam.com/terms)

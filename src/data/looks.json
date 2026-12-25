@@ -1,0 +1,112 @@
+{
+ "soft_portrait": {
+  "name": "Soft Portrait",
+  "best": "skin, window light, friends",
+  "intensity": 0.8
+ },
+ "brown_tone": {
+  "name": "Brown Tone",
+  "best": "cafés, autumn, old streets",
+  "intensity": 0.8
+ },
+ "warm_gold": {
+  "name": "Warm Gold",
+  "best": "late light, food, skin",
+  "intensity": 0.8
+ },
+ "clean_slide": {
+  "name": "Clean Slide",
+  "best": "everyday, travel, products",
+  "intensity": 0.8
+ },
+ "cool_pastel": {
+  "name": "Cool Pastel",
+  "best": "sky, beach, white rooms",
+  "intensity": 0.8
+ },
+ "bright_cream": {
+  "name": "Bright Cream",
+  "best": "brunch, flowers, soft light",
+  "intensity": 0.8
+ },
+ "disposable": {
+  "name": "Disposable",
+  "best": "trips, parties, everyday",
+  "intensity": 0.75
+ },
+ "faded_print": {
+  "name": "Faded Print",
+  "best": "memories, summer, road trips",
+  "intensity": 0.8
+ },
+ "vintage_slide": {
+  "name": "Vintage Slide",
+  "best": "reds, yellows, sunny streets",
+  "intensity": 0.75
+ },
+ "pocket_05": {
+  "name": "Pocket 05",
+  "best": "nights out, friends, mirror selfies",
+  "intensity": 0.8
+ },
+ "documentary": {
+  "name": "Documentary",
+  "best": "streets, people, gray days",
+  "intensity": 0.8
+ },
+ "tungsten_night": {
+  "name": "Tungsten Night",
+  "best": "neon, city nights, lamps",
+  "intensity": 0.75
+ },
+ "cinema": {
+  "name": "Cinema",
+  "best": "dusk, rain, quiet moments",
+  "intensity": 0.75
+ },
+ "toy_camera": {
+  "name": "Toy Camera",
+  "best": "dreamy days, flowers, pets",
+  "intensity": 0.8
+ },
+ "pink_pastel": {
+  "name": "Pink Pastel",
+  "best": "sweets, flowers, soft pink",
+  "intensity": 0.8
+ },
+ "soft_matte": {
+  "name": "Soft Matte",
+  "best": "calm rooms, mornings, plants",
+  "intensity": 0.8
+ },
+ "vivid_color": {
+  "name": "Vivid Color",
+  "best": "color, markets, sunny days",
+  "intensity": 0.7
+ },
+ "rich_landscape": {
+  "name": "Rich Landscape",
+  "best": "mountains, sea, green fields",
+  "intensity": 0.75
+ },
+ "flash_party": {
+  "name": "Flash Party",
+  "best": "parties, dinners, nights in",
+  "intensity": 0.8
+ },
+ "sunset_gold": {
+  "name": "Sunset Gold",
+  "best": "golden hour, sunsets, skin",
+  "intensity": 0.75
+ },
+ "street_mono": {
+  "name": "Street Mono",
+  "best": "streets, contrast, shadows",
+  "intensity": 1.0
+ },
+ "soft_mono": {
+  "name": "Soft Mono",
+  "best": "portraits, calm, texture",
+  "intensity": 1.0
+ }
+}

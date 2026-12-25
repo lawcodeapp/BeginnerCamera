@@ -1,15 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://beginnercam.com/</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://beginnercam.com/download</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://beginnercam.com/support</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://beginnercam.com/privacy</loc><lastmod>2026-11-08</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://beginnercam.com/terms</loc><lastmod>2026-11-18</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://beginnercam.com/guides/</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://beginnercam.com/guides/how-to-take-aesthetic-photos</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://beginnercam.com/guides/rule-of-thirds-iphone</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://beginnercam.com/guides/leading-lines-photography</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://beginnercam.com/guides/food-photography-iphone</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://beginnercam.com/guides/golden-ratio-vs-rule-of-thirds</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://beginnercam.com/guides/composition-cheat-sheet</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://beginnercam.com/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beginnercam.com/guides/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beginnercam.com/guides/how-to-take-aesthetic-photos</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://beginnercam.com/assets/og/how-to-take-aesthetic-photos.jpg</image:loc></image:image></url>
+  <url><loc>https://beginnercam.com/guides/rule-of-thirds-iphone</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://beginnercam.com/assets/og/rule-of-thirds-iphone.jpg</image:loc></image:image></url>
+  <url><loc>https://beginnercam.com/guides/photos-of-people-phone</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://beginnercam.com/assets/og/photos-of-people-phone.jpg</image:loc></image:image></url>
+  <url><loc>https://beginnercam.com/guides/composition-camera-app</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://beginnercam.com/assets/og/composition-camera-app.jpg</image:loc></image:image></url>
+  <url><loc>https://beginnercam.com/guides/camera-grid-iphone-android</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://beginnercam.com/assets/og/camera-grid-iphone-android.jpg</image:loc></image:image></url>
+  <url><loc>https://beginnercam.com/guides/leading-lines-photography</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://beginnercam.com/assets/og/leading-lines-photography.jpg</image:loc></image:image></url>
+  <url><loc>https://beginnercam.com/guides/frame-within-a-frame</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://beginnercam.com/assets/og/frame-within-a-frame.jpg</image:loc></image:image></url>
+  <url><loc>https://beginnercam.com/guides/food-photography-iphone</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://beginnercam.com/assets/og/food-photography-iphone.jpg</image:loc></image:image></url>
+  <url><loc>https://beginnercam.com/guides/concert-photos-phone</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://beginnercam.com/assets/og/concert-photos-phone.jpg</image:loc></image:image></url>
+  <url><loc>https://beginnercam.com/guides/golden-ratio-vs-rule-of-thirds</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://beginnercam.com/assets/og/golden-ratio-vs-rule-of-thirds.jpg</image:loc></image:image></url>
+  <url><loc>https://beginnercam.com/guides/composition-cheat-sheet</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://beginnercam.com/assets/og/composition-cheat-sheet.jpg</image:loc></image:image></url>
+  <url><loc>https://beginnercam.com/about</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beginnercam.com/download</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beginnercam.com/privacy</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beginnercam.com/support</loc><lastmod>2026-11-08</lastmod></url>
+  <url><loc>https://beginnercam.com/terms</loc><lastmod>2026-11-18</lastmod></url>
 </urlset>

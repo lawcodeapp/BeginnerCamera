@@ -1,4 +1,7 @@
+# Search engines and AI assistants are welcome.
 User-agent: *
 Allow: /
+Disallow: /src/
+Disallow: /tools/
 
 Sitemap: https://beginnercam.com/sitemap.xml

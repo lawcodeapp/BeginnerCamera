@@ -1,0 +1,121 @@
+<!--{"slug":"index","kind":"home","faq":true,"h1":"Same spot. Same phone. Better photo.","og":["Same spot. Same phone. Better photo.","people_rule_of_thirds","rule_of_thirds"],
+"title":"Beginner Cam: Aesthetic Camera & Composition Guide App",
+"description":"A camera app for iPhone and Android that shows you where everything goes. Line up aesthetic photos with live composition guides, then add a film look. Free to start."}-->
+<main id="main">
+<section class="hero dark"><div class="wrap hero__in">
+<div>
+<h1><span>Same spot.</span> <span>Same phone.</span> <span>Better photo.</span></h1>
+<p class="hero__lead"><strong>Beginner Cam is a composition camera app for iPhone and Android.</strong> It draws a guide for your scene right on the camera, so you see where everything goes before you tap.</p>
+<p class="hero__terms">Free to start. Pay once. No subscription.</p>
+{{stores}}
+</div>
+<div class="finder is-on">
+<div class="finder__status"><span class="finder__cue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Lined up</span></span><span class="finder__guide">Rule of thirds</span></div>
+<div class="finder__glass" role="group" aria-label="Try it: drag the photo, or use the arrow keys, until the guide lines turn yellow">
+<img class="finder__photo" src="/assets/photos/hero-900.webp" srcset="/assets/photos/hero-900.webp 900w, /assets/photos/hero-1400.webp 1400w" sizes="(max-width: 900px) 128vw, 690px" width="900" height="1200" fetchpriority="high" draggable="false" alt="A woman by a river at sunset, tucking her hair back. The rule of thirds grid is drawn on top, with her face where two lines cross.">
+{{lines rule_of_thirds}}<div class="finder__ring"></div></div>
+<div class="finder__foot"><span data-todo>Drag the photo until the lines turn yellow</span><a data-done data-get href="/download">Now try it on your own scene</a><button class="finder__again" type="button">Start over</button></div>
+<span class="sr finder__said" aria-live="polite"></span>
+</div></div></section>
+
+<section class="section" aria-labelledby="scenes-t"><div class="wrap">
+<h2 id="scenes-t">What are you shooting?</h2>
+<p class="intro">Pick a scene, then the example that looks like yours. Beginner Cam puts those lines on your camera. There are {{num.people}}.</p>
+<div class="tabs" role="tablist" aria-label="Scenes">
+<button role="tab" type="button" id="t-people" aria-controls="p-people" aria-selected="true">People</button><button role="tab" type="button" id="t-food" aria-controls="p-food">Food</button><button role="tab" type="button" id="t-scenery" aria-controls="p-scenery">Scenery</button><button role="tab" type="button" id="t-city" aria-controls="p-city">City</button><button role="tab" type="button" id="t-pets" aria-controls="p-pets">Pets</button><button role="tab" type="button" id="t-cafes" aria-controls="p-cafes">Cafes</button><button role="tab" type="button" id="t-concerts" aria-controls="p-concerts">Concerts</button><button role="tab" type="button" id="t-camping" aria-controls="p-camping">Camping</button></div>
+<div class="panel" role="tabpanel" id="p-people" aria-labelledby="t-people"><h3>People</h3><div class="shots">
+{{shot people_rule_of_thirds rule_of_thirds | Rule of thirds | Put the face where two lines cross.}}
+{{shot people_lead_room lead_room | Lead room | Leave space where they look.}}
+{{shot people_head_shoulders head_shoulders | Head and shoulders | Fit them in the outline.}}</div></div>
+<div class="panel" role="tabpanel" id="p-food" aria-labelledby="t-food"><h3>Food</h3><div class="shots">
+{{shot food_top_down top_down | Top-down | Hold the phone flat above.}}
+{{shot food_rule_of_odds rule_of_odds | Rule of odds | Group dishes in threes.}}
+{{shot food_negative_space negative_space | Negative space | Leave the table empty.}}</div></div>
+<div class="panel" role="tabpanel" id="p-scenery" aria-labelledby="t-scenery"><h3>Scenery</h3><div class="shots">
+{{shot scenery_low_horizon low_horizon | Low horizon | Let the sky fill the frame.}}
+{{shot scenery_frame_in_frame frame_in_frame | Frame in frame | Shoot through a gate.}}
+{{shot scenery_vanishing_point vanishing_point | Vanishing point | Aim where the lines meet.}}</div></div>
+<div class="panel" role="tabpanel" id="p-city" aria-labelledby="t-city"><h3>City</h3><div class="shots">
+{{shot city_leading_lines leading_lines | Leading lines | Let the tracks lead to them.}}
+{{shot city_pattern_break pattern_break | Break the pattern | Find a pattern, then break it.}}
+{{shot city_frame_in_frame frame_in_frame | Frame in frame | Use a window as the frame.}}</div></div>
+<div class="panel" role="tabpanel" id="p-pets" aria-labelledby="t-pets"><h3>Pets</h3><div class="shots">
+{{shot pets_eye_line eye_line | Eye line | Get down to their level.}}
+{{shot pets_lead_room lead_room | Lead room | Leave space where they look.}}
+{{shot pets_golden_spiral golden_spiral | Golden spiral | Made for a curled-up cat.}}</div></div>
+<div class="panel" role="tabpanel" id="p-cafes" aria-labelledby="t-cafes"><h3>Cafes</h3><div class="shots">
+{{shot cafes_leading_lines leading_lines | Leading lines | Shoot along the counter.}}
+{{shot cafes_frame_in_frame frame_in_frame | Frame in frame | Shoot through a window.}}
+{{shot cafes_negative_space negative_space | Negative space | Give the wall most of the photo.}}</div></div>
+<div class="panel" role="tabpanel" id="p-concerts" aria-labelledby="t-concerts"><h3>Concerts</h3><div class="shots">
+{{shot concert_frame_in_frame frame_in_frame | Frame in frame | Ask a friend for their hands.}}
+{{shot concert_leading_lines leading_lines | Leading lines | Follow the barriers to the stage.}}
+{{shot concert_low_horizon low_horizon | Low horizon | Leave room for the lights.}}</div></div>
+<div class="panel" role="tabpanel" id="p-camping" aria-labelledby="t-camping"><h3>Camping</h3><div class="shots">
+{{shot camping_frame_in_frame frame_in_frame | Frame in frame | Shoot from inside the tent.}}
+{{shot camping_triangle triangle | Triangle | Sit inside the tent's shape.}}
+{{shot camping_low_horizon low_horizon | Low horizon | Keep the sunset big.}}</div></div>
+<div class="more"><a class="btn" data-get href="/download">Get these guides</a><p>Two guides in every scene are free, with nothing to sign up for.</p></div>
+</div></section>
+
+<section class="section" id="how" aria-labelledby="how-t"><div class="wrap">
+<h2 id="how-t">Pick, line up, tap</h2>
+<ol class="steps">
+<li><div class="frame frame--grid">{{photo food_top_down}}{{photo pets_eye_line}}{{photo city_leading_lines}}{{photo cafes_frame_in_frame}}</div><div><h3>1. Pick a photo you like</h3><p>Every guide comes with an example. Choose the one that looks like what's in front of you.</p></div></li>
+<li><div class="frame is-on">{{photo cafes_leading_lines}}{{lines leading_lines}}</div><div><h3>2. Line it up</h3><p>The guide sits on your live camera. Move until your scene fits, then tap. The lines never show in the photo.</p></div></li>
+<li><div class="frame frame--split"><img src="/assets/looks/original.webp" width="720" height="960" loading="lazy" alt="A portrait at sunset before a look is added"><img src="/assets/looks/warm_gold.webp" width="720" height="960" loading="lazy" alt="The same portrait with the Warm Gold look"></div><div><h3>3. Add a film look</h3><p>See it on your own photo, set the strength, then save or share. Your original stays as it was.</p></div></li>
+</ol></div></section>
+
+<section class="section dark" id="looks" aria-labelledby="looks-t"><div class="wrap looks">
+<div class="looks__photo"><img src="/assets/looks/warm_gold.webp" width="720" height="960" loading="lazy" alt="The same portrait in the Warm Gold look"></div>
+<div><h2 id="looks-t">{{num.looks}} film looks, all our own</h2>
+<p class="intro">Tap one to see it. Each look says what it suits, and Clean Slide and Soft Portrait are free.</p>
+<ul class="looks__list">{{looks}}</ul>
+<div class="more"><a class="btn" data-get href="/download">Try a look on your photo</a></div></div>
+</div></section>
+
+<section class="section" aria-labelledby="new-t"><div class="wrap">
+<h2 id="new-t">{{new.title}}</h2><p class="intro">{{new.text}}</p>
+<div class="screens">
+<div><img src="/assets/app/cam_thirds.webp" width="540" height="1153" loading="lazy" alt="Beginner Cam's camera with the grid in yellow and the words Lined up at the top"><h3>It tells you when it's right</h3><p>The lines turn yellow and the phone taps your hand.</p></div>
+<div><img src="/assets/app/suggest.webp" width="540" height="1153" loading="lazy" alt="Beginner Cam looking at a plate of curry and suggesting the Top-down guide"><h3>It suggests a guide</h3><p>Point it at your scene. It picks one, right on your phone.</p></div>
+<div><img src="/assets/app/handoff.webp" width="540" height="1153" loading="lazy" alt="The screen a friend sees: a body outline to fit you into and one large shutter button"><h3>Hand it to a friend</h3><p>They see where you should stand and one big button.</p></div>
+<div><img src="/assets/app/collage.webp" width="540" height="1153" loading="lazy" alt="Four photos arranged as a collage of paper prints, ready to share"><h3>Ready to post</h3><p>Share as a print, a story, a collage or a photo dump.</p></div>
+</div></div></section>
+
+<section class="section" id="pro" aria-labelledby="pro-t"><div class="wrap cols">
+<div><h2 id="pro-t">Pay once, or don't pay</h2>
+<p class="intro">Shoot, save and share with the free guides and looks for as long as you like. One payment unlocks the rest for good. The store shows the price in your currency before you buy.</p>
+<div class="more"><a class="btn" data-get href="/download">Start free</a></div></div>
+<div class="table" style="margin-top:0"><table><thead><tr><th><span class="sr">Feature</span></th><th>Free</th><th>Pro</th></tr></thead><tbody>
+<tr><th>Composition guides</th><td>{{num.free_guides}}</td><td>All {{num.guides}}</td></tr>
+<tr><th>Film looks</th><td>2</td><td>All {{num.looks}}</td></tr>
+<tr><th>Photo and video</th><td>Yes</td><td>Yes</td></tr>
+<tr><th>Dual: both cameras at once</th><td>No</td><td>Yes, on phones that support it</td></tr>
+<tr><th>Library, crop, straighten, trim</th><td>Yes</td><td>Yes</td></tr>
+<tr><th>Small Beginner Cam mark on saved photos</th><td>Yes</td><td>None</td></tr>
+<tr><th>Ads or subscription</th><td>None</td><td>None</td></tr>
+</tbody></table></div></div></section>
+
+<section class="section" id="faq" aria-labelledby="faq-t"><div class="wrap cols">
+<div><h2 id="faq-t">Before you download</h2><p class="intro">Anything else? <a href="/support">Support</a> has more answers and our email.</p></div>
+<div class="faq" style="margin-top:0">
+<details open><summary>Is Beginner Cam free?</summary><p>It is free to download, and you can shoot, save and share with the free guides and looks without paying. One optional payment unlocks every guide, every look and Dual, and removes the small mark from your photos. It is not a subscription.</p></details>
+<details><summary>Which phones does it work on?</summary><p>iPhones with iOS 16 or later, from the App Store, and Android phones with Android 8.0 or later, from Google Play. Dual needs a phone that can run both cameras at once, such as an iPhone XS or later.</p></details>
+<details><summary>Do I need to know photography?</summary><p>No. You choose an example photo and match it. There are no terms to learn.</p></details>
+<details><summary>Are my photos uploaded?</summary><p>No. There is no account and no upload. Your photos and videos stay on your phone unless you share them, and location is removed from the photos you save.</p></details>
+<details><summary>Will the lines show in my photo?</summary><p>No. The guide is only drawn on the screen. You can also hide it with one tap when you just want the shot.</p></details>
+<details><summary>How is it different from my camera's grid?</summary><p>The grid in your phone shows thirds. Beginner Cam adds circles for plates, frames for doorways, outlines for people, curves and diagonals, each with an example photo of the same kind of scene.</p></details>
+<details><summary>Which languages does it speak?</summary><p>Sixteen: English, Japanese, Korean, German, Simplified and Traditional Chinese, Spanish, French, Brazilian Portuguese, Italian, Turkish, Indonesian, Thai, Vietnamese, Arabic and Khmer.</p></details>
+</div></div></section>
+
+<section class="section" aria-labelledby="learn-t"><div class="wrap">
+<h2 id="learn-t">See how the shots are made</h2><p class="intro">Short lessons with the lines drawn on every photo. <a href="/guides/">See the whole course</a>.</p>
+<ul class="lessons">{{lesson how-to-take-aesthetic-photos}}{{lesson photos-of-people-phone}}{{lesson rule-of-thirds-iphone}}{{lesson food-photography-iphone}}{{lesson concert-photos-phone}}{{lesson composition-cheat-sheet}}</ul>
+</div></section>
+
+<section class="section dark close" id="download" aria-labelledby="close-t"><div class="wrap close__in">
+<div><h2 id="close-t">Your next photo is a good one to start with</h2><p>Free to start, with no account to make. Open it, pick a scene and line up your first shot.</p>{{stores}}</div>
+<div class="fan" aria-hidden="true"><div><img src="/assets/photos/pets_eye_line-480.webp" width="480" height="640" loading="lazy" alt=""></div><div><img src="/assets/photos/people_pair-480.webp" width="480" height="640" loading="lazy" alt=""></div><div><img src="/assets/photos/food_rule_of_odds-480.webp" width="480" height="640" loading="lazy" alt=""></div></div>
+</div></section>
+</main>

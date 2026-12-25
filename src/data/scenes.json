@@ -1,0 +1,195 @@
+{
+ "people": {
+  "guides": [
+   "rule_of_thirds",
+   "center_focus",
+   "full_body",
+   "waist_up",
+   "selfie",
+   "eye_line",
+   "head_shoulders",
+   "two_people",
+   "sitting",
+   "fill_frame",
+   "walking",
+   "lead_room",
+   "group",
+   "golden_ratio",
+   "frame_in_frame",
+   "side_light",
+   "negative_space",
+   "pair",
+   "triangle",
+   "leading_lines",
+   "diagonal_flow",
+   "golden_spiral"
+  ],
+  "free": [
+   "rule_of_thirds",
+   "center_focus",
+   "full_body",
+   "waist_up"
+  ]
+ },
+ "food": {
+  "guides": [
+   "top_down",
+   "center_focus",
+   "fill_frame",
+   "rule_of_thirds",
+   "flat_lay",
+   "negative_space",
+   "golden_ratio",
+   "side_light",
+   "l_frame",
+   "rule_of_odds",
+   "triangle",
+   "radial",
+   "cross_diagonals",
+   "pattern_break",
+   "golden_spiral"
+  ],
+  "free": [
+   "top_down",
+   "center_focus"
+  ]
+ },
+ "scenery": {
+  "guides": [
+   "low_horizon",
+   "high_horizon",
+   "rule_of_thirds",
+   "center_focus",
+   "mirror_symmetry",
+   "leading_lines",
+   "golden_ratio",
+   "layers",
+   "s_curve",
+   "frame_in_frame",
+   "negative_space",
+   "vanishing_point",
+   "triangle",
+   "diagonal_flow",
+   "golden_spiral"
+  ],
+  "free": [
+   "low_horizon",
+   "high_horizon"
+  ]
+ },
+ "city": {
+  "guides": [
+   "mirror_symmetry",
+   "leading_lines",
+   "rule_of_thirds",
+   "column",
+   "center_focus",
+   "vanishing_point",
+   "frame_in_frame",
+   "golden_ratio",
+   "split_half",
+   "layers",
+   "negative_space",
+   "diagonal_flow",
+   "cross_diagonals",
+   "pattern_break",
+   "s_curve"
+  ],
+  "free": [
+   "mirror_symmetry",
+   "leading_lines"
+  ]
+ },
+ "pets": {
+  "guides": [
+   "rule_of_thirds",
+   "center_focus",
+   "eye_line",
+   "fill_frame",
+   "head_shoulders",
+   "lead_room",
+   "golden_ratio",
+   "negative_space",
+   "frame_in_frame",
+   "side_light",
+   "pair",
+   "layers",
+   "triangle",
+   "diagonal_flow",
+   "golden_spiral"
+  ],
+  "free": [
+   "rule_of_thirds",
+   "center_focus"
+  ]
+ },
+ "cafes": {
+  "guides": [
+   "mirror_symmetry",
+   "rule_of_thirds",
+   "center_focus",
+   "top_down",
+   "fill_frame",
+   "frame_in_frame",
+   "flat_lay",
+   "side_light",
+   "golden_ratio",
+   "leading_lines",
+   "rule_of_odds",
+   "l_frame",
+   "negative_space",
+   "split_half",
+   "pattern_break"
+  ],
+  "free": [
+   "mirror_symmetry",
+   "rule_of_thirds"
+  ]
+ },
+ "concert": {
+  "guides": [
+   "center_focus",
+   "rule_of_thirds",
+   "low_horizon",
+   "mirror_symmetry",
+   "head_shoulders",
+   "fill_frame",
+   "layers",
+   "frame_in_frame",
+   "leading_lines",
+   "lead_room",
+   "negative_space",
+   "side_light",
+   "golden_ratio",
+   "triangle",
+   "diagonal_flow"
+  ],
+  "free": [
+   "center_focus",
+   "rule_of_thirds"
+  ]
+ },
+ "camping": {
+  "guides": [
+   "low_horizon",
+   "rule_of_thirds",
+   "center_focus",
+   "high_horizon",
+   "top_down",
+   "triangle",
+   "frame_in_frame",
+   "leading_lines",
+   "layers",
+   "flat_lay",
+   "negative_space",
+   "side_light",
+   "s_curve",
+   "vanishing_point",
+   "rule_of_odds"
+  ],
+  "free": [
+   "low_horizon",
+   "rule_of_thirds"
+  ]
+ }
+}

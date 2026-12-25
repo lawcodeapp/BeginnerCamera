@@ -1,32 +1,38 @@
 # Beginner Cam website
 
-A static landing page (HTML, CSS, JavaScript, no build step) for GitHub Pages or any static host.
+Plain HTML, CSS and JavaScript on GitHub Pages. Its job is to get people to download the app: every page has store buttons, phones see only their own store, and computers get a QR code.
 
-```
-website/
-  index.html        landing page (hero, how it works, features, screens, FAQ, download)
-  privacy.html      privacy policy (draft, review before publishing)
-  terms.html        terms of use (draft, review before publishing)
-  404.html          not-found page (GitHub Pages uses it automatically)
-  download.html     short link page for QR codes and bios (sends phones to their store)
-  support.html      support page and FAQ
-  guides/           composition guides (hub plus six articles), images in assets/guides/
-  css/style.css     all styles
-  js/main.js        sticky download bar, scroll reveals, gallery arrows
-  assets/           icon, screenshots, social share image
-  robots.txt, sitemap.xml, site.webmanifest, favicon.ico, apple-touch-icon.png, .nojekyll
+## Change something
+
+Most pages are built from `src/`. Edit there, then run:
+
+```bash
+python3 tools/build.py      # writes the .html pages, sitemap.xml and llms.txt
 ```
 
-## Release day: the iPhone app goes live
+```
+src/site.json       release switches, "updated" date, App Store provider token
+src/pages/          home, course hub, about, download, 404
+src/lessons/        one file per lesson (order: src/data/course.json)
+src/data/           guides, looks and scenes from the app (tools/sync_app.py), photo alt texts
+css/site.css, js/site.js     the current design
+css/style.css, js/main.js    the old design, still used by support, privacy and terms
+support.html, privacy.html, terms.html   still edited by hand
+tools/images.py     photos, looks, screens and share images from the app repo (needs pillow)
+tools/indexnow.py   tells Bing and other engines about changed pages, after a push
+```
 
-The App Store links already point to `https://apps.apple.com/app/id6823768363`. Until the app is out, the App Store buttons show "· soon" and are not clickable. On the day it is live:
+Change `updated` in `src/site.json` only when the text really changed: Google compares it.
 
-1. `js/main.js` and `download.html`: set `APP_STORE_LIVE = true` (one line in each).
-2. `index.html`: uncomment the Smart App Banner line (`apple-itunes-app`).
-3. `index.html` structured data: add `https://apps.apple.com/app/id6823768363` to the Organization `sameAs` list and the MobileApplication `downloadUrl` list.
-4. Update `<lastmod>` in `sitemap.xml` for the pages you changed.
+## When version 2.0 is live
 
-The sticky bar shows only the store for the visitor's phone (both on desktop); see `js/main.js`.
+In `src/site.json` set `android_2_live` to `true` once 2.0 is on Google Play, and `ios_2_live` once it is on the App Store. Then build and push. The "Coming in version 2.0" heading changes with each switch, and the guide, photo and look counts change when both are on, so the site never promises something a visitor can't install.
+
+## See which pages bring downloads
+
+Store links carry the page's name (`web-home`, `web-rule-of-thirds-iphone`...), never anything about a person. Google Play shows them in Play Console under acquisition reports. For the App Store, copy your provider token (`pt`) from App Store Connect > App Analytics > Campaigns into `app_store_pt` in `src/site.json`; without it Apple does not count campaigns. `/tt`, `/ig` and the other short links keep their own codes, and the QR code uses `qr`.
+
+## Address
 
 The site lives at `beginnercam.com` (the `CNAME` file); `www.beginnercam.com` redirects there. Canonical links, Open Graph, the sitemap and robots.txt all use `https://beginnercam.com`, so Google never sees a canonical URL that redirects (that confuses the search result, including its favicon). The app already links to `https://beginnercam.com/privacy.html`; its Terms of Use open Apple's Standard EULA, and Support opens an email to sopheareachte@gmail.com. The support page is at `https://beginnercam.com/support`; use it as the App Store Support URL.
 
@@ -34,7 +40,7 @@ The site lives at `beginnercam.com` (the `CNAME` file); `www.beginnercam.com` re
 
 - **Store badges.** The buttons are styled to look like the store badges. Apple and Google ask you to use their official artwork, so swap them in before launch: Apple's badge from <https://developer.apple.com/app-store/marketing/guidelines/> (App Store marketing tools) and Google's from <https://play.google.com/intl/en_us/badges/>.
 - **Logo.** The golden ratio camera icon: `assets/icon.webp` (256px, rounded corners baked in) on the page, `assets/icon-192.png` / `icon-512.png` in the web manifest and `apple-touch-icon.png` (180px, square; iOS rounds it). The favicon is the separate golden spiral emblem on a navy circle: `favicon.ico` (16/32/48px) and `assets/favicon-96.png`, with the gold lines thickened at small sizes so they stay visible.
-- **Screenshots.** `assets/screens/*.jpg` (and the `.webp` copies) are 600 px wide captures from the simulator. Retake both when the design changes. Photos showing people need model releases.
+- **Screenshots.** `assets/app/` is made by `tools/images.py` from the app repo. The example photos are AI-made; the footer and About page say so.
 - **Privacy policy and terms.** Final for the app as of October 22, 2026 (no account, nothing uploaded, RevenueCat for purchases, local notifications, offer times in Keychain and iCloud). Update them whenever the app starts handling data differently (for example analytics or v2 ads), and keep them in step with the App Store privacy labels.
 
 ## Host on GitHub Pages
@@ -50,10 +56,10 @@ All links inside the site are relative, so it works both on a custom domain and 
 ## Search (SEO)
 
 What is on the site:
-- Home title matches the store name ("Beginner Cam: Aesthetic Guide"). Structured data on the home page: Organization (with the social profiles in `sameAs`), WebSite, MobileApplication (no ratings: Google needs real ones shown on the page) and the FAQ.
+- Home title uses the new store name. Structured data on the home page: Organization (with the social profiles in `sameAs`), WebSite, MobileApplication (no ratings: Google needs real ones shown on the page) and the FAQ.
 - Social links in every footer and on the download page (`rel="me"`). Update all of them together if a profile URL changes.
-- Guides in `guides/`: hand-written, illustrated with the app's own guide overlays. Add new ones to the hub (`guides/index.html`), the home "Learn" section and `sitemap.xml`. Write each one by hand; mass-produced pages count as spam to Google.
-- WebP screenshots with a JPG fallback (`<picture>`); keep both when retaking screenshots.
+- Lessons in `src/lessons/`: each opens with a direct answer of 40 to 60 words, then examples, a table and questions. Add new ones to `src/data/course.json` and the hub. Write each one by hand; mass-produced pages count as spam to Google.
+- `llms.txt`: a plain summary for AI assistants. Google says it does not use it; it does no harm.
 - No analytics or cookies (the privacy policy promises that); Search Console gives search data without them.
 
 Checklist for the owner (accounts only you can reach):
@@ -61,6 +67,7 @@ Checklist for the owner (accounts only you can reach):
 - [x] Instagram: professional account, and Settings › Privacy › allow public photos and videos to appear in search engine results.
 - [x] Every bio links to `https://beginnercam.com/download` (sends phones to their store); one display name everywhere: "Beginner Cam: Aesthetic Guide".
 - [ ] Google Search Console: submit `https://beginnercam.com/sitemap.xml`, request indexing for the guide pages, and add the Instagram, TikTok and YouTube platform properties (search data for your posts).
+- [ ] Google Search Console: check that the site is included in Search generative AI features (AI Overviews, AI Mode).
 - [ ] Bing Webmaster Tools: import the site from Search Console and submit the sitemap (Bing also feeds Copilot and ChatGPT search).
 - [x] App Store Connect and Play Console: Marketing URL `https://beginnercam.com`, Support URL `https://beginnercam.com/support`.
 - [ ] Post a short video for each guide on YouTube with the same title, and use the same words in captions ("photo composition", "rule of thirds", "aesthetic photos").
@@ -73,12 +80,8 @@ Checklist for the owner (accounts only you can reach):
 - Check the share preview with a link debugger (for example the Facebook Sharing Debugger or LinkedIn Post Inspector).
 - Run Lighthouse in Chrome DevTools for performance, accessibility and SEO.
 
-## Edit locally
-
-Open `index.html` in a browser, or serve the folder so everything behaves like the live site:
+## Preview
 
 ```bash
-cd website
-python3 -m http.server 8000
-# open http://localhost:8000
+python3 -m http.server 8000     # then http://localhost:8000 (links without .html work only on GitHub Pages)
 ```

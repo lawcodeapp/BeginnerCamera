@@ -1,0 +1,41 @@
+<!--{"slug":"download","bare":true,"h1":"Get Beginner Cam","title":"Download Beginner Cam for iPhone and Android","description":"Get Beginner Cam, the composition camera app with live guides and film looks, from the App Store or Google Play. Free to start, no account, no subscription."}-->
+<main id="main" class="getpage dark">
+<a class="brand" href="/"><img src="/assets/icon.webp" alt="" width="34" height="34">Beginner Cam</a>
+<div class="getpage__say"><h1>Same spot. Same phone. Better photo.</h1>
+<p>Line up your shot with live guides, then add a film look.</p></div>
+<div class="getpage__shot is-on"><div class="shot__photo"><img src="/assets/photos/people_rule_of_thirds-960.webp" width="960" height="1280" fetchpriority="high" alt="A woman sitting on a rock on the right side of the frame, with the rule of thirds grid lined up in yellow">{{lines rule_of_thirds}}</div></div>
+{{stores}}
+<p class="getpage__note">Free to start. No account. No subscription. <a href="/">See how it works</a></p>
+</main>
+<script>
+// Sends the visitor to their phone's store. Skipped with ?stay (to preview the
+// page) and after one redirect in this tab, so Back does not bounce.
+(function () {
+  'use strict';
+  var ua = navigator.userAgent;
+  var mine = /Android/i.test(ua) ? 'google'
+    : /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'apple' : null;
+  // Campaign links (/tt, /ig, /yt, /pin, /th, /x, /fb and the QR code) arrive as
+  // ?c=<code>. The code names the platform only, never a person or a device. It
+  // replaces the page's own label in the store links.
+  var campaign = (location.search.match(/[?&]c=([a-z]{1,12})\b/) || [])[1];
+  var target = null;
+  document.querySelectorAll('[data-store]').forEach(function (link) {
+    if (campaign) {
+      link.href = link.dataset.store === 'google'
+        ? link.href.replace(/&referrer=.*/, '&referrer=' + encodeURIComponent('utm_source=' + campaign + '&utm_medium=' + (campaign === 'qr' ? 'web' : 'social')))
+        : link.href.replace(/ct=[^&]*/, 'ct=' + campaign);
+    }
+    if (link.dataset.store === mine) { target = link.href; link.classList.add('is-mine'); }
+  });
+  if (mine) document.documentElement.classList.add('on-phone');
+  if (!target || /[?&]stay\b/.test(location.search)) return;
+  // Search and AI crawlers stay here, so the page can be read and indexed.
+  if (/bot|crawl|spider|slurp|Google-InspectionTool|Lighthouse|ChatGPT-User|Claude-User|Perplexity-User/i.test(ua)) return;
+  try {
+    if (sessionStorage.getItem('bc-download-redirected')) return;
+    sessionStorage.setItem('bc-download-redirected', '1');
+  } catch (e) { /* storage blocked: redirect anyway */ }
+  location.replace(target);
+})();
+</script>
